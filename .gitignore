@@ -1,0 +1,32 @@
+# 1. SENSITIVE - Never push these
+wp-config.php
+.htaccess
+*.sql
+*.log
+
+# 2. LARGE FILES - These will slow down your repo
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/backup/
+wp-content/cache/
+
+# 3. WORDPRESS CORE - Optional to ignore (recommended to keep repo slim)
+wp-admin/
+wp-includes/
+/index.php
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+
+# 4. OS/IDE SPECIFIC
+.DS_Store
+.idea/
+.vscode/
+node_modules/
+
+# 5. THEMES & PLUGINS - Ignore defaults, but whitelist YOUR theme
+wp-content/themes/*
+!wp-content/themes/your-custom-theme-name/
+
+wp-content/plugins/hello.php
