@@ -4,11 +4,13 @@ wp-config.php
 *.sql
 *.log
 
+
 # 2. LARGE FILES - These will slow down your repo
 wp-content/uploads/
 wp-content/upgrade/
 wp-content/backup/
 wp-content/cache/
+wp-content/plugins/
 
 # 3. WORDPRESS CORE - Optional to ignore (recommended to keep repo slim)
 wp-admin/
