@@ -1,0 +1,9 @@
+[project]
+name = "data-structures-implementation"
+version = "0.1.0"
+description = "Python implementations of graphs, AVL trees, B-trees and B+ trees"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
